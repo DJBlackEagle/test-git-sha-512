@@ -4,3 +4,4 @@ Das ist gut oder?
 Neues feature 1.
 Weitere feature 2
 Feature 3
+update readme nochmal.
