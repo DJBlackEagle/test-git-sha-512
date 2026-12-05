@@ -29,3 +29,4 @@ fix: ee
 cho: sdfdsjh
 feat: dhgjd
 fix: ads
+chore singer
